@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.inventory-test.db
+.gui-smoke.db
+oring_inventory.db
+oring_inventory.log*
+oring_history_*.csv
